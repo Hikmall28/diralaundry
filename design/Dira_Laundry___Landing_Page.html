@@ -1,0 +1,849 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dira Laundry — Good Suci, Good Service | Jakarta Barat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="073875ffc737a538===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'teal-segar': '#2E8B9A',
+        'deep-navy': '#132A3E',
+        'ice-mint': '#D7F0F2',
+        'ice-mint-soft': '#F0FAFB',
+        'warm-yellow': '#F2C14E',
+        'on-warm-yellow': '#251A00',
+        'slate-body': '#475569',
+        'light-primary': '#006876',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D3F7FF',
+        'light-on-primary-container': '#001F24',
+        'light-secondary': '#132A3E',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-low': '#F0FAFB',
+        'light-surface-container': '#D7F0F2',
+        'light-on-surface': '#132A3E',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#6E797B',
+        'light-outline-variant': '#DAE4E7',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin h-16 flex items-center justify-between gap-4">
+        <a href="#top" class="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <div class="w-9 h-9 rounded-full bg-warm-yellow text-on-warm-yellow flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">checkroom</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface leading-none" data-design-text-token="title-md">Dira Laundry</span>
+            <span class="hidden sm:block font-label text-label-sm text-light-primary leading-none mt-1" data-design-text-token="label-sm">Good Suci, Good Service</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-6">
+          <a href="#keunggulan" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Keunggulan</a>
+          <a href="#harga" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Harga</a>
+          <a href="#galeri" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Galeri</a>
+          <a href="#kontak" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Kontak</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20konsultasi%20atau%20pesan%20layanan%20laundry." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Pesan WA</span>
+          </a>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Nav Drawer -->
+      <nav id="mobile-nav" aria-label="Menu navigasi mobile" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-page-margin py-3">
+        <div class="grid grid-cols-2 gap-2">
+          <a href="#keunggulan" class="mobile-nav-link px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface" data-design-text-token="label-lg">Keunggulan</a>
+          <a href="#harga" class="mobile-nav-link px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface" data-design-text-token="label-lg">Harga</a>
+          <a href="#galeri" class="mobile-nav-link px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface" data-design-text-token="label-lg">Galeri Hasil</a>
+          <a href="#kontak" class="mobile-nav-link px-3 py-2 rounded font-label text-label-lg text-light-on-surface hover:bg-light-surface" data-design-text-token="label-lg">Lokasi &amp; Kontak</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin py-10 md:py-16 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-7 flex flex-col items-start gap-5">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-warm-yellow text-on-warm-yellow px-3.5 py-1.5 font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-sm">Good Suci, Good Service</span>
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Laundry Profesional untuk Pakaian yang Suci, Bersih &amp; Harum</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Dira Laundry hadir dengan layanan laundry kiloan, satuan premium, baju bayi, hingga perawatan sepatu &amp; tas di Jakarta Barat.</p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto pt-1">
+              <!-- COMPONENT: button-primary -->
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20laundry." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded border-2 border-light-primary bg-light-primary text-light-on-primary px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy hover:border-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pesan via WhatsApp</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#harga" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded border-2 border-light-secondary bg-light-surface text-light-secondary px-6 py-3.5 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+                <span data-design-text-token="label-lg">Lihat Pricelist</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-5">
+            <div class="rounded-lg bg-light-surface p-2.5 border border-light-outline-variant shadow-md">
+              <div class="rounded-md overflow-hidden aspect-[4/3] md:aspect-[4/4] bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfmYTr_tDgFFFq0kio915TFgnI_KRD9rAlO5_BOQoMXUbLnHpnA5NgfJ0eCo3pQpWNmwZZ-0W5jykmyCSsNsM8yjWj3SeFaDggOoj6rJ_Km_1f5jGh_bcxBLRKrv_iq5KFtBIyioGgZzvqYvzL0zRfXz6Z-8SjtTac_j6gRFGW_u8oI_ztlA8vHY17enhHdnWitcaoRNaTu-edIeOpRuj7Q_DhBpLgDHz0c77nWBo-Q70-JzI_8OHxRw" alt="Plang neon box bulat Dira Laundry bertuliskan Good Suci, Good Service" class="w-full h-full object-cover" data-stitch-original-src="932707a754691b9d===../../uploads/494037d4-27d7-4bde-81eb-f237d9d45b90-3ee3a8.jpg">
+              </div>
+              <div class="px-2 pt-3 pb-1 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+                  <span class="material-symbols-outlined text-title-md text-teal-segar" aria-hidden="true">location_on</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Jl. Haji Jaani No. 42, Jakarta Barat</span>
+                </div>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Buka Setiap Hari</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Keunggulan (4 Kartu) -->
+      <section id="keunggulan" class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col gap-2 max-w-xl">
+            <h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Kenapa Memilih Dira Laundry?</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Perawatan pakaian harian hingga item spesial ditangani rapi, higienis, dan tepat waktu.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface border border-light-outline-variant p-5 flex flex-col gap-3 shadow-sm">
+              <header class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Suci &amp; Higienis</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Penanganan bersih, aman untuk pakaian sehari-hari &amp; baju bayi.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface border border-light-outline-variant p-5 flex flex-col gap-3 shadow-sm">
+              <header class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bolt</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Fleksibel 1 &amp; 3 Hari</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Tersedia paket kilat 1 hari maupun reguler 3 hari sesuai kebutuhan Anda.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface border border-light-outline-variant p-5 flex flex-col gap-3 shadow-sm">
+              <header class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">spa</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Wangi Tahan Lama</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Pewangi pilihan yang lembut, segar, dan harum sepanjang hari.</p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md bg-light-surface border border-light-outline-variant p-5 flex flex-col gap-3 shadow-sm">
+              <header class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Packing Rapi &amp; Aman</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Sepatu dikemas dengan pouch khusus &amp; silica gel anti-lembap.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Pricelist Interaktif -->
+      <section id="harga" class="py-12 md:py-section bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2 max-w-xl">
+              <h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Daftar Harga Resmi</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Pilih durasi pengerjaan yang paling pas, lalu klik Pesan untuk langsung terhubung ke WhatsApp.</p>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full md:w-auto overflow-x-auto">
+              <div role="tablist" aria-label="Filter durasi layanan" class="inline-flex items-center gap-1 p-1.5 rounded-full bg-light-surface border border-light-outline-variant">
+                <button role="tab" id="tab-semua" data-filter="semua" aria-selected="true" aria-controls="pricelist-container" tabindex="0" class="pricelist-tab px-3.5 py-2 rounded-full font-label text-label-lg bg-light-primary text-light-on-primary transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Semua Layanan</span>
+                </button>
+                <button role="tab" id="tab-reguler" data-filter="reguler" aria-selected="false" aria-controls="pricelist-container" tabindex="-1" class="pricelist-tab px-3.5 py-2 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Reguler (3 Hari)</span>
+                </button>
+                <button role="tab" id="tab-kilat" data-filter="kilat" aria-selected="false" aria-controls="pricelist-container" tabindex="-1" class="pricelist-tab px-3.5 py-2 rounded-full font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span data-design-text-token="label-lg">Kilat (1 Hari)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pricelist Content (Rendered from PRICELIST_DATA constant) -->
+          <div id="pricelist-container" role="tabpanel" aria-labelledby="tab-semua" tabindex="0">
+            <!-- Mobile Cards View -->
+            <div id="pricelist-mobile" class="grid grid-cols-1 gap-3 md:hidden">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-3 shadow-sm">
+            <header class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci + Setrika Reguler</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Minimal: 3 kg</p>
+              </div>
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20%2B%20Setrika%20Reguler%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </header>
+            
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-light-outline-variant">
+              <div class="rounded bg-light-surface-container-low p-2.5">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</p>
+                <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 9.000/kg</p>
+              </div>
+              <div class="rounded bg-light-primary-container p-2.5">
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Kilat (1 Hari)</p>
+                <p class="font-title text-title-md text-light-on-primary-container tabular-nums" data-design-text-token="title-md">Rp 15.000/kg</p>
+              </div>
+            </div>
+          
+          </article>
+        
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-3 shadow-sm">
+            <header class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Kering Lipat</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Minimal: 3 kg</p>
+              </div>
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20Kering%20Lipat%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </header>
+            
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-light-outline-variant">
+              <div class="rounded bg-light-surface-container-low p-2.5">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</p>
+                <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 7.000/kg</p>
+              </div>
+              <div class="rounded bg-light-primary-container p-2.5">
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Kilat (1 Hari)</p>
+                <p class="font-title text-title-md text-light-on-primary-container tabular-nums" data-design-text-token="title-md">Rp 12.000/kg</p>
+              </div>
+            </div>
+          
+          </article>
+        
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-3 shadow-sm">
+            <header class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Setrika Wangi &amp; Lipat</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Minimal: 3 kg</p>
+              </div>
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Setrika%20Wangi%20%26%20Lipat%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </header>
+            
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-light-outline-variant">
+              <div class="rounded bg-light-surface-container-low p-2.5">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</p>
+                <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 7.000/kg</p>
+              </div>
+              <div class="rounded bg-light-primary-container p-2.5">
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Kilat (1 Hari)</p>
+                <p class="font-title text-title-md text-light-on-primary-container tabular-nums" data-design-text-token="title-md">Rp 9.000/kg</p>
+              </div>
+            </div>
+          
+          </article>
+        
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-3 shadow-sm">
+            <header class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Satuan Premium</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Minimal: 1 pcs</p>
+              </div>
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20Satuan%20Premium%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </header>
+            
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-light-outline-variant">
+              <div class="rounded bg-light-surface-container-low p-2.5">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</p>
+                <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 15.000</p>
+              </div>
+              <div class="rounded bg-light-primary-container p-2.5">
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Kilat (1 Hari)</p>
+                <p class="font-title text-title-md text-light-on-primary-container tabular-nums" data-design-text-token="title-md">Rp 20.000</p>
+              </div>
+            </div>
+          
+          </article>
+        
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-3 shadow-sm">
+            <header class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Lipat Baju Baby</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Minimal: 3 kg</p>
+              </div>
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20Lipat%20Baju%20Baby%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </header>
+            
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-light-outline-variant">
+              <div class="rounded bg-light-surface-container-low p-2.5">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</p>
+                <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 9.000/kg</p>
+              </div>
+              <div class="rounded bg-light-primary-container p-2.5">
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Kilat (1 Hari)</p>
+                <p class="font-title text-title-md text-light-on-primary-container tabular-nums" data-design-text-token="title-md">Rp 15.000/kg</p>
+              </div>
+            </div>
+          
+          </article>
+        </div>
+            <!-- Desktop Table View -->
+            <div class="hidden md:block rounded-md bg-light-surface border border-light-outline-variant overflow-hidden shadow-sm">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="bg-light-secondary text-light-on-secondary">
+                    <th class="px-6 py-4 font-label text-label-lg" data-design-text-token="label-lg">Layanan</th>
+                    <th class="px-6 py-4 font-label text-label-lg" data-design-text-token="label-lg">Minimal Order</th>
+                    <th id="col-reguler" class="px-6 py-4 font-label text-label-lg" data-design-text-token="label-lg">Reguler (3 Hari)</th>
+                    <th id="col-kilat" class="px-6 py-4 font-label text-label-lg" data-design-text-token="label-lg">Kilat (1 Hari)</th>
+                    <th class="px-6 py-4 font-label text-label-lg text-right" data-design-text-token="label-lg">Pesan</th>
+                  </tr>
+                </thead>
+                <tbody id="pricelist-desktop" class="divide-y divide-light-outline-variant">
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci + Setrika Reguler</td>
+            <td class="px-6 py-4 font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">3 kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 9.000/kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 15.000/kg</td>
+            <td class="px-6 py-4 text-right">
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20%2B%20Setrika%20Reguler%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </td>
+          </tr>
+        
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Kering Lipat</td>
+            <td class="px-6 py-4 font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">3 kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 7.000/kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 12.000/kg</td>
+            <td class="px-6 py-4 text-right">
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20Kering%20Lipat%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </td>
+          </tr>
+        
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Setrika Wangi &amp; Lipat</td>
+            <td class="px-6 py-4 font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">3 kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 7.000/kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 9.000/kg</td>
+            <td class="px-6 py-4 text-right">
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Setrika%20Wangi%20%26%20Lipat%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </td>
+          </tr>
+        
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Satuan Premium</td>
+            <td class="px-6 py-4 font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">1 pcs</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 15.000</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 20.000</td>
+            <td class="px-6 py-4 text-right">
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20Satuan%20Premium%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </td>
+          </tr>
+        
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cuci Lipat Baju Baby</td>
+            <td class="px-6 py-4 font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">3 kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 9.000/kg</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 15.000/kg</td>
+            <td class="px-6 py-4 text-right">
+              <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20Cuci%20Lipat%20Baju%20Baby%20(Reguler%203%20Hari%20%2F%20Kilat%201%20Hari)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy">
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </td>
+          </tr>
+        </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Callout Cuci Sepatu & Tas -->
+          <div class="rounded-md bg-light-surface border border-light-outline-variant p-5 md:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-sm">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded bg-warm-yellow text-on-warm-yellow flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">steps</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md md:text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cuci &amp; Perawatan Sepatu &amp; Tas</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Deep clean aman untuk bahan kanvas, kulit, maupun mesh—dilengkapi pouch pelindung &amp; silica gel anti-lembap.</p>
+              </div>
+            </div>
+            <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20tanya%20harga%20untuk%20layanan%20Cuci%20%26%20Perawatan%20Sepatu%20%26%20Tas." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded bg-light-secondary text-light-on-secondary px-5 py-3 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Tanya Harga via WA</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Galeri Hasil Pengerjaan -->
+      <section id="galeri" class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col gap-2 max-w-xl">
+            <h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Bukti Hasil Pengerjaan</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Foto asli hasil perawatan sepatu dan tas pelanggan Dira Laundry.</p>
+          </div>
+
+          <div class="grid grid-cols-2 md:grid-cols-3 gap-4 items-stretch">
+            <figure class="h-full rounded-md bg-light-surface border border-light-outline-variant overflow-hidden flex flex-col shadow-sm">
+              <div class="aspect-square bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBiEwT2kSsv7YPVRxK1ou6O2YSbk4kSXPVlqPS5FuTgod2w8bFj4cJIC92MxOalb2o8Ypt78YJAvNEr0FKFZ1urnliMIbZv8uEdoi3fiKbPgruS9W4cw1bYWQWXF-uFf3zb34nAxC1aSyWCF_X84su3N1rsYefHEGFtdADRTt0iX1FiVYB7RJ_93EBkavnYDyheV-ydQGf8RU0IlSanmHAu4Ge6J7za9JRiJgJ2UxZhii4f6KF2r7sdoO0" alt="Sneakers putih bersih dikemas rapi dalam pouch dengan silica gel" class="w-full h-full object-cover" data-stitch-original-src="310f93a560206b04===../../uploads/1a4941a1-6cb2-437d-b049-5292c067d395-dd0c2e.jpg">
+              </div>
+              <figcaption class="p-3.5 md:p-4 font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Sneakers putih bersih, dikemas rapi dengan pouch &amp; silica gel
+              </figcaption>
+            </figure>
+
+            <figure class="h-full rounded-md bg-light-surface border border-light-outline-variant overflow-hidden flex flex-col shadow-sm">
+              <div class="aspect-square bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCalou7WtnzcpbAO4Wk-CcnOxCtsxG8Pze43woYeVxH4MPctqiyZotyAV04dDRUVAPPILWmVr-55cn-wqrKSQU7_fByS7aP-EN_UzdOiJ_LW1l3bmL3eMClslxfN0EX44RJSBgRQ-UeJkQK21sI4eXDHfIKr5SKs40jFtmT76o-uzkYHMx_N9A7sXKzRE2gXytL1E9FPbXUuDMqFTuEzPlvQOkslp86ojMCHWIs_QebIXtBUkMEq43XHZM" alt="Sepatu sneaker Adidas Samba bersih pada bagian upper dan sol" class="w-full h-full object-cover" data-stitch-original-src="461368b6259e1967===../../uploads/f068cdbe-cd84-4dbe-8c71-db449a943e55-ba1ea9.jpg">
+              </div>
+              <figcaption class="p-3.5 md:p-4 font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Deep clean sepatu hingga detail upper &amp; sol
+              </figcaption>
+            </figure>
+
+            <figure class="col-span-2 md:col-span-1 h-full rounded-md bg-light-surface border border-light-outline-variant overflow-hidden flex flex-col shadow-sm">
+              <div class="aspect-[16/10] md:aspect-square bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvIuyNX0MXjnbLtw30Pc6U2lGzLLVwJGb-QnmxJBlinXFYi0C26rjWICX0sYGumCQ-SSJvF22Y7SxxcibBSIrRBThoZpOvrIrHwHaJ1pW97ltDjEU-qCtbawMyJb5XZTP9z21MeAYeXNmmQeMb90w1mOPE8TyRrjsKaJsSpQFJ8N6zIgS2J-avKXRYLJJPhLM04KVflwwDGwPAcM2C1Jv1uZiGhIt_2rzdY7ZaIHUq4foB8ITaqTo86I4" alt="Tas olahraga Adidas hitam hasil perawatan bersih" class="w-full h-full object-cover" data-stitch-original-src="8b6af745a9ab0fec===../../uploads/375d8a54-b9f0-4b30-9569-19f1f8e04330-5687c9.jpg">
+              </div>
+              <figcaption class="p-3.5 md:p-4 font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Perawatan tas olahraga bersih &amp; bebas bau
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Cara Pemesanan (3 Langkah) -->
+      <section class="py-12 md:py-section bg-light-surface-container border-y border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col gap-2 max-w-xl">
+            <h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Cara Pemesanan</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Tiga langkah praktis untuk pakaian, sepatu, dan tas yang kembali bersih.</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+            <div class="h-full rounded-md bg-light-surface p-5 border border-light-outline-variant flex items-start gap-4">
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg tabular-nums shrink-0">
+                <span data-design-text-token="label-lg">1</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Chat WhatsApp &amp; Pilih Layanan</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Konsultasikan jenis cucian (Kiloan, Satuan, Sepatu &amp; Tas) dan pilih durasi 1 atau 3 hari.</p>
+              </div>
+            </div>
+
+            <div class="h-full rounded-md bg-light-surface p-5 border border-light-outline-variant flex items-start gap-4">
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg tabular-nums shrink-0">
+                <span data-design-text-token="label-lg">2</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Antar ke Outlet / Konfirmasi Jadwal</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Antar langsung ke Jl. Haji Jaani No. 42 atau konfirmasi jadwal pengantaran via WhatsApp.</p>
+              </div>
+            </div>
+
+            <div class="h-full rounded-md bg-light-surface p-5 border border-light-outline-variant flex items-start gap-4">
+              <!-- COMPONENT: badge-numeric -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg tabular-nums shrink-0">
+                <span data-design-text-token="label-lg">3</span>
+              </span>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Selesai Tepat Waktu</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Cucian selesai sesuai jadwal—bersih, suci, rapi, dan harum sepanjang hari.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section Lokasi & Kontak -->
+      <section id="kontak" class="py-12 md:py-section bg-light-surface">
+        <div class="max-w-6xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-7 flex flex-col gap-5">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Lokasi &amp; Kontak</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Kunjungi outlet kami di Jakarta Barat atau hubungi langsung via WhatsApp untuk tanya-tanya dan pemesanan.</p>
+            </div>
+
+            <div class="flex flex-col gap-3">
+              <!-- COMPONENT: card-interactive -->
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Haji+Jaani+No.+42+Jakarta+Barat" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex items-center justify-between gap-4 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <div class="flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded bg-light-surface text-light-primary flex items-center justify-center shrink-0 border border-light-outline-variant">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">location_on</span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Buka Google Maps</h3>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jl. Haji Jaani No. 42, Jakarta Barat</p>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-light-primary shrink-0" aria-hidden="true">open_in_new</span>
+              </a>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <a href="https://wa.me/62895340133754" target="_blank" rel="noopener noreferrer" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex items-center gap-3.5 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <div class="w-10 h-10 rounded bg-light-surface text-light-primary flex items-center justify-center shrink-0 border border-light-outline-variant">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  </div>
+                  <div>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">WhatsApp / Telepon</p>
+                    <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">+62 895-3401-33754</p>
+                  </div>
+                </a>
+
+                <a href="mailto:diralaundry1@gmail.com" class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex items-center gap-3.5 transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <div class="w-10 h-10 rounded bg-light-surface text-light-primary flex items-center justify-center shrink-0 border border-light-outline-variant">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+                  </div>
+                  <div>
+                    <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Email</p>
+                    <p class="font-title text-title-md text-light-on-surface break-all" data-design-text-token="title-md">diralaundry1@gmail.com</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-5">
+            <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low shadow-sm">
+              <div class="aspect-[4/3] overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGrOk8-PZf2HeHczqWMxLT7PrwTPvtdwGytYmaRZ4_oqYM3uSU9Qdip5z_9EMDIXDmgb_1qu-D8r7AEF5lKHEKS_T8S-1rOx7aqKMMyek1EdY5vZaaTUpGHdmp2opE3N5Gkm91D5pe4gjRcEc5FdnqB2ArE5FxPU_nbie7IBcXlf1JirLz4kZCjbo3tlYDbp2MVlyT3TZdiqDpZMp0IRNEDjkzdjXqEdIgn7kIqZPwL3LrXjVmDj_2oQ" alt="Tampak depan outlet fisik Dira Laundry di Jakarta Barat" class="w-full h-full object-cover" data-stitch-original-src="edefe28ea8cd7911===../../uploads/c2995280-f214-4ef5-ba96-06770060fdce-40f892.jpg">
+              </div>
+              <div class="p-4 flex items-center justify-between gap-2 bg-light-surface">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Outlet Dira Laundry — Jakarta Barat</span>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Haji+Jaani+No.+42+Jakarta+Barat" target="_blank" rel="noopener noreferrer" class="font-label text-label-sm text-light-primary hover:underline" data-design-text-token="label-sm">Petunjuk Arah</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-secondary text-light-on-secondary py-8 pb-24 md:pb-8">
+      <div class="max-w-6xl mx-auto px-page-margin md:pr-40 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+        <div class="flex items-center gap-2">
+          <span class="font-headline text-title-md" data-design-text-token="title-md">Dira Laundry</span>
+          <span class="font-body text-body-md text-ice-mint" data-design-text-token="body-md">— Good Suci, Good Service</span>
+        </div>
+        <p class="font-body text-body-md text-ice-mint" data-design-text-token="body-md">© 2026 Dira Laundry. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/62895340133754?text=Halo%20Dira%20Laundry%2C%20saya%20mau%20pesan%20layanan%20laundry." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp Dira Laundry" class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full bg-light-primary text-light-on-primary px-4 py-3 shadow-lg border-2 border-light-surface transition-transform duration-state-change ease-state-change hover:scale-105 hover:bg-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+      <span class="font-label text-label-lg" data-design-text-token="label-lg">Chat WA</span>
+    </a>
+
+  </div>
+
+  <script>
+    // Data Pricelist Resmi Dira Laundry (dipisahkan ke konstanta agar mudah diedit)
+    const WHATSAPP_NUMBER = "62895340133754";
+
+    const PRICELIST_DATA = [
+      {
+        id: "cuci-setrika-reguler",
+        nama: "Cuci + Setrika Reguler",
+        minimal: "3 kg",
+        kilat: "Rp 15.000/kg",
+        reguler: "Rp 9.000/kg"
+      },
+      {
+        id: "cuci-kering-lipat",
+        nama: "Cuci Kering Lipat",
+        minimal: "3 kg",
+        kilat: "Rp 12.000/kg",
+        reguler: "Rp 7.000/kg"
+      },
+      {
+        id: "setrika-wangi-lipat",
+        nama: "Setrika Wangi & Lipat",
+        minimal: "3 kg",
+        kilat: "Rp 9.000/kg",
+        reguler: "Rp 7.000/kg"
+      },
+      {
+        id: "cuci-satuan-premium",
+        nama: "Cuci Satuan Premium",
+        minimal: "1 pcs",
+        kilat: "Rp 20.000",
+        reguler: "Rp 15.000"
+      },
+      {
+        id: "cuci-lipat-baju-baby",
+        nama: "Cuci Lipat Baju Baby",
+        minimal: "3 kg",
+        kilat: "Rp 15.000/kg",
+        reguler: "Rp 9.000/kg"
+      }
+    ];
+
+    function buildWhatsAppUrl(serviceName, durationLabel) {
+      const message = `Halo Dira Laundry, saya mau pesan layanan ${serviceName} (${durationLabel}).`;
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    function renderPricelist(filter) {
+      const mobileContainer = document.getElementById("pricelist-mobile");
+      const desktopContainer = document.getElementById("pricelist-desktop");
+      const colReguler = document.getElementById("col-reguler");
+      const colKilat = document.getElementById("col-kilat");
+
+      if (!mobileContainer || !desktopContainer) return;
+
+      colReguler.classList.toggle("hidden", filter === "kilat");
+      colKilat.classList.toggle("hidden", filter === "reguler");
+
+      mobileContainer.innerHTML = PRICELIST_DATA.map((item) => {
+        let priceBlock = "";
+        let waDuration = "Reguler 3 Hari / Kilat 1 Hari";
+
+        if (filter === "semua") {
+          priceBlock = `
+            <div class="grid grid-cols-2 gap-2 pt-2 border-t border-light-outline-variant">
+              <div class="rounded bg-light-surface-container-low p-2.5">
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</p>
+                <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">${item.reguler}</p>
+              </div>
+              <div class="rounded bg-light-primary-container p-2.5">
+                <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Kilat (1 Hari)</p>
+                <p class="font-title text-title-md text-light-on-primary-container tabular-nums" data-design-text-token="title-md">${item.kilat}</p>
+              </div>
+            </div>
+          `;
+        } else if (filter === "reguler") {
+          waDuration = "Reguler 3 Hari";
+          priceBlock = `
+            <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Reguler (3 Hari)</span>
+              <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">${item.reguler}</span>
+            </div>
+          `;
+        } else {
+          waDuration = "Kilat 1 Hari";
+          priceBlock = `
+            <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Kilat (1 Hari)</span>
+              <span class="font-title text-title-lg text-light-primary tabular-nums" data-design-text-token="title-lg">${item.kilat}</span>
+            </div>
+          `;
+        }
+
+        return `
+          <article
+            data-component-id="card-action"
+            data-component-type="card"
+            data-component-variant="action"
+            class="rounded-md bg-light-surface border border-light-outline-variant p-4 flex flex-col gap-3 shadow-sm"
+          >
+            <header class="flex items-start justify-between gap-3">
+              <div>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${item.nama}</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Minimal: ${item.minimal}</p>
+              </div>
+              <a
+                href="${buildWhatsAppUrl(item.nama, waDuration)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1 rounded bg-light-primary text-light-on-primary px-3.5 py-2 font-label text-label-lg shrink-0 transition-colors duration-state-change ease-state-change hover:bg-deep-navy"
+              >
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </header>
+            ${priceBlock}
+          </article>
+        `;
+      }).join("");
+
+      desktopContainer.innerHTML = PRICELIST_DATA.map((item) => {
+        const waDuration = filter === "kilat" ? "Kilat 1 Hari" : filter === "reguler" ? "Reguler 3 Hari" : "Reguler 3 Hari / Kilat 1 Hari";
+        return `
+          <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">${item.nama}</td>
+            <td class="px-6 py-4 font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">${item.minimal}</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-on-surface tabular-nums ${filter === "kilat" ? "hidden" : ""}" data-design-text-token="title-md">${item.reguler}</td>
+            <td class="px-6 py-4 font-title text-title-md text-light-primary tabular-nums ${filter === "reguler" ? "hidden" : ""}" data-design-text-token="title-md">${item.kilat}</td>
+            <td class="px-6 py-4 text-right">
+              <a
+                href="${buildWhatsAppUrl(item.nama, waDuration)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-1.5 rounded bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-deep-navy"
+              >
+                <span data-design-text-token="label-lg">Pesan</span>
+              </a>
+            </td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    // Tab switching
+    const tabs = document.querySelectorAll(".pricelist-tab");
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const filter = tab.getAttribute("data-filter");
+        tabs.forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute("aria-selected", isSelected ? "true" : "false");
+          t.setAttribute("tabindex", isSelected ? "0" : "-1");
+          t.classList.toggle("bg-light-primary", isSelected);
+          t.classList.toggle("text-light-on-primary", isSelected);
+          t.classList.toggle("text-light-on-surface-variant", !isSelected);
+        });
+        document.getElementById("pricelist-container").setAttribute("aria-labelledby", tab.id);
+        renderPricelist(filter);
+      });
+    });
+
+    // Mobile menu toggle
+    const menuBtn = document.getElementById("mobile-menu-btn");
+    const mobileNav = document.getElementById("mobile-nav");
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener("click", () => {
+        const expanded = menuBtn.getAttribute("aria-expanded") === "true";
+        menuBtn.setAttribute("aria-expanded", expanded ? "false" : "true");
+        mobileNav.classList.toggle("hidden", expanded);
+      });
+      document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          menuBtn.setAttribute("aria-expanded", "false");
+          mobileNav.classList.add("hidden");
+        });
+      });
+    }
+
+    // Initial render
+    renderPricelist("semua");
+  </script>
+
+
+</body></html>

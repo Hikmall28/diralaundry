@@ -1,0 +1,6 @@
+{
+  "name": "Dira Laundry",
+  "description": "Dira Laundry — Good Suci, Good Service. Layanan laundry kiloan, satuan premium, baju bayi, serta perawatan sepatu dan tas di Jakarta Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
